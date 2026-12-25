@@ -1,0 +1,150 @@
+<mjml>
+  <mj-head>
+    <mj-title>Merry Christmas, and thank you for 2026</mj-title>
+    <mj-preview>A short look back at ISF Forum 2026, and my warmest wishes for your Christmas.</mj-preview>
+    <mj-attributes>
+      <mj-all font-family="Arial, Helvetica, sans-serif" />
+      <mj-section padding="0px" />
+      <mj-column padding="0px" />
+      <mj-image padding="0px" />
+      <mj-text color="#222222" font-size="16px" line-height="1.65" padding="0 36px 16px 36px" />
+      <mj-class name="letter" font-family="Georgia, 'Times New Roman', serif" font-size="17px" line-height="1.7" color="#1F2A28" />
+    </mj-attributes>
+    <mj-style>
+      a { color: #1E6F64; }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#F2F4F3" width="600px">
+
+    <mj-section padding="22px 0 10px 0">
+      <mj-column>
+        <mj-text font-size="12px" line-height="1.5" color="#5E6B68" align="center" padding="0 24px">A Christmas note from David Adeleke</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Flyer -->
+    <mj-section background-color="#FFFFFF" border-radius="6px 6px 0 0" padding="0">
+      <mj-column>
+        <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/isf-xmas-flyer.jpg" width="600px" border-radius="6px 6px 0 0" alt="Merry Christmas from Innovation and Scale Forum and Ibadan Start-up Fest, framed by photos from ISF Forum 2026." />
+      </mj-column>
+    </mj-section>
+
+    <!-- Letter opening -->
+    <mj-section background-color="#FFFFFF" padding="36px 0 8px 0">
+      <mj-column>
+        <mj-text mj-class="letter">Dear friend,</mj-text>
+        <mj-text mj-class="letter">It is Christmas morning, and before the day gets busy I wanted to write to you myself.</mj-text>
+        <mj-text mj-class="letter">This year we gave ISF Forum a big theme, Scale Without Borders. On 28 November you filled a room in Ibadan with it: founders, investors, operators and first-time builders, all asking how a business born here can serve customers far beyond here.</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Photo grid -->
+    <mj-section background-color="#FFFFFF" padding="4px 30px 0 30px">
+      <mj-group width="100%">
+        <mj-column width="50%" padding="0 6px 12px 6px">
+          <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/gala-laugh.jpg" border-radius="6px" alt="Two guests laughing together at the ISF Forum 2026 gala." />
+        </mj-column>
+        <mj-column width="50%" padding="0 6px 12px 6px">
+          <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/speaker.jpg" border-radius="6px" alt="A speaker addressing the hall from the podium." />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <mj-section background-color="#FFFFFF" padding="0 30px 0 30px">
+      <mj-group width="100%">
+        <mj-column width="50%" padding="0 6px 12px 6px">
+          <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/award.jpg" border-radius="6px" alt="An award being presented on stage at the Scale Without Borders gala." />
+        </mj-column>
+        <mj-column width="50%" padding="0 6px 12px 6px">
+          <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/audience.jpg" border-radius="6px" alt="Guests deep in conversation in the audience." />
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <mj-section background-color="#FFFFFF" padding="0 0 30px 0">
+      <mj-column>
+        <mj-text align="center" font-size="13px" line-height="1.5" color="#5E6B68" padding="4px 36px 0 36px">A few moments from 28 November</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Reflections -->
+    <mj-section background-color="#FFFFFF" padding="0 36px 0 36px">
+      <mj-column>
+        <mj-text font-size="12px" font-weight="700" letter-spacing="2px" color="#1E6F64" padding="0 0 12px 0">THREE THINGS THAT STAYED WITH ME</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-wrapper background-color="#FFFFFF" padding="0 36px 10px 36px">
+      <mj-section background-color="#EEF6F4" border-radius="8px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="16%" padding="18px 0 0 0">
+            <mj-text align="center" font-size="20px" font-weight="700" line-height="36px" color="#0F1F1D" padding="0"><span style="display:inline-block;width:36px;height:36px;line-height:36px;border-radius:18px;background:#F28C28;">1</span></mj-text>
+          </mj-column>
+          <mj-column width="84%" padding="16px 0 6px 0">
+            <mj-text font-size="16px" font-weight="700" line-height="1.4" color="#0F1F1D" padding="0 18px 4px 0">The corridors were as busy as the stages.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#3E4B48" padding="0 18px 10px 0">Some of the best moments I saw happened between sessions, in conversations nobody had scheduled.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+    <mj-wrapper background-color="#FFFFFF" padding="0 36px 10px 36px">
+      <mj-section background-color="#EEF6F4" border-radius="8px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="16%" padding="18px 0 0 0">
+            <mj-text align="center" font-size="20px" font-weight="700" line-height="36px" color="#0F1F1D" padding="0"><span style="display:inline-block;width:36px;height:36px;line-height:36px;border-radius:18px;background:#F28C28;">2</span></mj-text>
+          </mj-column>
+          <mj-column width="84%" padding="16px 0 6px 0">
+            <mj-text font-size="16px" font-weight="700" line-height="1.4" color="#0F1F1D" padding="0 18px 4px 0">Builders in the Southwest are thinking continental.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#3E4B48" padding="0 18px 10px 0">I heard it in the pitches and in the questions from the floor. The ambition in that hall reached well past Ibadan.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+    <mj-wrapper background-color="#FFFFFF" padding="0 36px 30px 36px">
+      <mj-section background-color="#EEF6F4" border-radius="8px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="16%" padding="18px 0 0 0">
+            <mj-text align="center" font-size="20px" font-weight="700" line-height="36px" color="#0F1F1D" padding="0"><span style="display:inline-block;width:36px;height:36px;line-height:36px;border-radius:18px;background:#F28C28;">3</span></mj-text>
+          </mj-column>
+          <mj-column width="84%" padding="16px 0 6px 0">
+            <mj-text font-size="16px" font-weight="700" line-height="1.4" color="#0F1F1D" padding="0 18px 4px 0">We still have work to do.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#3E4B48" padding="0 18px 10px 0">Some of you told me where the day fell short, and you were right to. Your notes are shaping how we plan the next edition.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Thanks and wish -->
+    <mj-section background-color="#FFFFFF" padding="0 0 6px 0">
+      <mj-column>
+        <mj-text mj-class="letter">To every speaker, partner, volunteer and member of our team who made the day happen, and to everyone who came or cheered us on from afar: thank you. ISF exists because you keep showing up for it.</mj-text>
+        <mj-text mj-class="letter">Whatever this season looks like for you, I hope it brings rest, good food and unhurried time with the people who matter most. Take a proper break. The work will still be there in January, and so will we.</mj-text>
+        <mj-text mj-class="letter" padding="6px 36px 20px 36px">Merry Christmas,<br />David Adeleke<br /><span style="font-family:Arial, Helvetica, sans-serif;font-size:14px;color:#5E6B68;">Convener, ISF Forum</span></mj-text>
+        <mj-text font-size="14px" line-height="1.6" color="#4A5A57" padding="0 36px 32px 36px"><strong style="color:#0F1F1D;">P.S.</strong> Raising in the new year? Our thank-you gift, <a href="https://forms.gle/79HjmwW5UYbTBeJS6" style="color:#1E6F64;text-decoration:underline;">Africa's Open Investors Database</a>, is still open to you.</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Socials -->
+    <mj-section background-color="#0F1F1D" padding="26px 0 26px 0">
+      <mj-column>
+        <mj-text align="center" font-size="15px" line-height="1.6" color="#D6E2DF" padding="0 40px 6px 40px">Follow along over the holidays and be first to hear what comes next.</mj-text>
+        <mj-text align="center" font-size="15px" font-weight="700" line-height="1.6" color="#FFFFFF" padding="0 40px"><a href="https://www.instagram.com/innovationandscaleforum" style="color:#5CC2B1;text-decoration:none;">Instagram</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/company/isfforum" style="color:#5CC2B1;text-decoration:none;">LinkedIn</a></mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Closing photo -->
+    <mj-section background-color="#0F1F1D" border-radius="0 0 6px 6px">
+      <mj-column>
+        <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/0514b143309624507727626ef5991a67a689a1fc/isf-2026/xmas-dec/hall-wide.jpg" width="600px" border-radius="0 0 6px 6px" alt="The main hall at ISF Forum 2026, with the stage lit up in front of a full audience." />
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section padding="22px 0 30px 0">
+      <mj-column>
+        <mj-text font-size="12px" line-height="1.6" color="#666666" align="center" padding="0 32px 6px 32px">ISF Forum &middot; Ibadan, Oyo State, Nigeria</mj-text>
+        <mj-text font-size="12px" line-height="1.6" color="#666666" align="center" padding="0 32px 6px 32px">You are receiving this email because you subscribed to updates from ISF Forum.</mj-text>
+        <mj-text font-size="12px" line-height="1.6" color="#666666" align="center" padding="0 32px"><a href="{{UNSUBSCRIBE_URL}}" style="color:#666666;text-decoration:underline;">Unsubscribe</a></mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
