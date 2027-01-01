@@ -1,0 +1,130 @@
+<mjml>
+  <mj-head>
+    <mj-title>Happy New Year. Let the new chapter begin.</mj-title>
+    <mj-preview>A New Year note from ISF Forum, with three small moves for your first week of 2027.</mj-preview>
+    <mj-attributes>
+      <mj-all font-family="Arial, Helvetica, sans-serif" />
+      <mj-section padding="0px" />
+      <mj-column padding="0px" />
+      <mj-image padding="0px" />
+      <mj-text color="#E8ECEA" font-size="16px" line-height="1.7" padding="0 40px 16px 40px" />
+    </mj-attributes>
+    <mj-style>
+      a { color: #5CC2B1; }
+      @media only screen and (max-width: 480px) {
+        .hero div { font-size: 30px !important; }
+        .num div { font-size: 30px !important; }
+      }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#0B0F0E" width="600px">
+
+    <mj-section padding="22px 0 12px 0">
+      <mj-column>
+        <mj-text font-size="12px" line-height="1.5" color="#7E8C89" align="center" padding="0 24px">ISF Forum &middot; A New Year note</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Animated hero -->
+    <mj-section background-color="#000000" border-radius="8px 8px 0 0" padding="0">
+      <mj-column>
+        <mj-image src="https://raw.githubusercontent.com/DaxlinksG/email-templates/cb55c560e3fcaf9edc85a07615eb02530eecdf1a/isf-2026/newyear-jan/isf-happy-new-year-2027.gif" width="600px" border-radius="8px 8px 0 0" href="https://www.instagram.com/innovationandscaleforum" alt="Happy New Year 2027. Let the new chapter begin. Innovation and Scale Forum x Ibadan Start-up Fest." />
+      </mj-column>
+    </mj-section>
+
+    <!-- Note -->
+    <mj-section background-color="#000000" padding="12px 0 10px 0">
+      <mj-column>
+        <mj-text align="center" font-size="15px" letter-spacing="6px" color="#2E9889" padding="0 40px 22px 40px">&#9650;&#9660;&#9650;</mj-text>
+        <mj-text css-class="hero" align="center" font-size="36px" font-weight="700" line-height="1.15" color="#FFFFFF" padding="0 30px 22px 30px">A blank page, and <span style="color:#2E9889;">it&nbsp;is&nbsp;yours.</span></mj-text>
+        <mj-text>Happy New Year, friend.</mj-text>
+        <mj-text>In November you filled a hall in Ibadan with one big idea: that a business born here can serve customers far beyond here. This year, we want to help you act on it.</mj-text>
+        <mj-text padding="0 40px 28px 40px">The first week of a year sets its tone, so here are three small moves worth making in the next seven&nbsp;days.</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Moves -->
+    <mj-section background-color="#000000" padding="0 40px 0 40px">
+      <mj-column>
+        <mj-text font-size="12px" font-weight="700" letter-spacing="2px" color="#2E9889" padding="0 0 12px 0">YOUR FIRST WEEK OF 2027</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-wrapper background-color="#000000" padding="0 40px 10px 40px">
+      <mj-section background-color="#111917" border-radius="10px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="22%" padding="18px 0 0 0">
+            <mj-text css-class="num" align="center" font-size="38px" font-weight="700" line-height="1" color="#2E9889" padding="0">01</mj-text>
+          </mj-column>
+          <mj-column width="78%" padding="18px 0 8px 0">
+            <mj-text font-size="17px" font-weight="700" line-height="1.35" color="#FFFFFF" padding="0 20px 6px 0">Name one new market.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#AAB8B4" padding="0 20px 10px 0">Write down the city or country where you want customers by December, and the first step to get there.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+    <mj-wrapper background-color="#000000" padding="0 40px 10px 40px">
+      <mj-section background-color="#111917" border-radius="10px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="22%" padding="18px 0 0 0">
+            <mj-text css-class="num" align="center" font-size="38px" font-weight="700" line-height="1" color="#2E9889" padding="0">02</mj-text>
+          </mj-column>
+          <mj-column width="78%" padding="18px 0 8px 0">
+            <mj-text font-size="17px" font-weight="700" line-height="1.35" color="#FFFFFF" padding="0 20px 6px 0">Start one investor conversation.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#AAB8B4" padding="0 20px 10px 0">Pick one investor who fits your stage and sector, and send a thoughtful note. <a href="https://forms.gle/79HjmwW5UYbTBeJS6" style="color:#5CC2B1;text-decoration:underline;">Our investor database</a> can help you find them.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+    <mj-wrapper background-color="#000000" padding="0 40px 30px 40px">
+      <mj-section background-color="#111917" border-radius="10px" padding="0">
+        <mj-group width="100%">
+          <mj-column width="22%" padding="18px 0 0 0">
+            <mj-text css-class="num" align="center" font-size="38px" font-weight="700" line-height="1" color="#2E9889" padding="0">03</mj-text>
+          </mj-column>
+          <mj-column width="78%" padding="18px 0 8px 0">
+            <mj-text font-size="17px" font-weight="700" line-height="1.35" color="#FFFFFF" padding="0 20px 6px 0">Tell us your goal for the year.</mj-text>
+            <mj-text font-size="15px" line-height="1.55" color="#AAB8B4" padding="0 20px 10px 0">Hit reply and send it in one line. We would love to cheer you on.</mj-text>
+          </mj-column>
+        </mj-group>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Sign-off -->
+    <mj-section background-color="#000000" padding="4px 0 34px 0">
+      <mj-column>
+        <mj-text>Here is to a year of building across&nbsp;borders.</mj-text>
+        <mj-text padding="4px 40px 0 40px">Happy New Year,<br /><strong style="color:#FFFFFF;">David Adeleke</strong><br /><span style="font-size:14px;color:#7E8C89;">and the ISF Forum team</span></mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Socials -->
+    <mj-section background-color="#2E9889" padding="28px 0 0 0">
+      <mj-column>
+        <mj-text align="center" font-size="20px" font-weight="700" line-height="1.35" color="#FFFFFF" padding="0 40px 6px 40px">Hear about ISF 2027 first.</mj-text>
+        <mj-text align="center" font-size="15px" line-height="1.6" color="#E6F4F1" padding="0 40px 18px 40px">Follow us for the first announcements of the&nbsp;year.</mj-text>
+      </mj-column>
+    </mj-section>
+    <mj-section background-color="#2E9889" border-radius="0 0 8px 8px" padding="0 70px 32px 70px">
+      <mj-group width="100%">
+        <mj-column width="50%" padding="0 6px">
+          <mj-button href="https://www.instagram.com/innovationandscaleforum" width="100%" background-color="#000000" color="#FFFFFF" font-size="15px" font-weight="700" border-radius="6px" inner-padding="13px 6px" padding="0">Instagram</mj-button>
+        </mj-column>
+        <mj-column width="50%" padding="0 6px">
+          <mj-button href="https://www.linkedin.com/company/isfforum" width="100%" background-color="#000000" color="#FFFFFF" font-size="15px" font-weight="700" border-radius="6px" inner-padding="13px 6px" padding="0">LinkedIn</mj-button>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-section padding="26px 0 30px 0">
+      <mj-column>
+        <mj-text font-size="12px" line-height="1.6" color="#7E8C89" align="center" padding="0 32px 6px 32px">ISF Forum &middot; Ibadan, Oyo State, Nigeria</mj-text>
+        <mj-text font-size="12px" line-height="1.6" color="#7E8C89" align="center" padding="0 32px 6px 32px">You are receiving this email because you subscribed to updates from ISF Forum.</mj-text>
+        <mj-text font-size="12px" line-height="1.6" color="#7E8C89" align="center" padding="0 32px"><a href="{{UNSUBSCRIBE_URL}}" style="color:#7E8C89;text-decoration:underline;">Unsubscribe</a></mj-text>
+      </mj-column>
+    </mj-section>
+
+  </mj-body>
+</mjml>
